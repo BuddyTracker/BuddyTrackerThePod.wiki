@@ -4,6 +4,7 @@ Meeting Notes
 
 <https://docs.google.com/document/d/1tWUkFSLbJFQ_ym4YrqdbFylf-XWbw4o6vfkVqdovAtI>
 
+***
 
 Action Items
 
@@ -11,6 +12,7 @@ Action Items
 
 <https://docs.google.com/document/d/1ruf7-X_lKpcCDqCo9FBUtOdo-WwMfe9nft2ROcEZ6Xw>
 
+***
 
 Agenda
 
